@@ -5,6 +5,14 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [Unreleased]
+
+### Changed
+- README: the "Live" section is now "Track record". The self-hosted runner is off, so new
+  issues do not get an automatic reply. The roadmap says the same.
+
+---
+
 ## [0.3.1] — 2026-06-10
 
 Live-fire release: everything here came out of running the operator against this repo's
